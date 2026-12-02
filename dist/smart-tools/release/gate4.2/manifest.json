@@ -1,0 +1,271 @@
+{
+  "release": "gate4.2",
+  "upstreamCommit": "331f3660b08cad53be26318e4c78259371149e9d",
+  "githubFiles": [
+    "dist/smart-tools/release/gate4.2/cz/homepage-nastroje-cz-1.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/interaktivni-poradna-cz-4.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/konfigurator-vlastniho-balicku-cz-1.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/kontrola-prekryvu-ucinnych-latek-cz-2.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/mybears-cz-loader-2.0.1-smart.js",
+    "dist/smart-tools/release/gate4.2/cz/mybears-cz-loader-engine-2.0.1-smart.js",
+    "dist/smart-tools/release/gate4.2/cz/mybears-product-guide-2.0-cz-core-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/mybears-product-guide-2.0-cz-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/cz/porovnavac-produktu-cz-2.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/manifest.json",
+    "dist/smart-tools/release/gate4.2/mybears-ui-2.0.0-gate4.1.css",
+    "dist/smart-tools/release/gate4.2/sk/homepage-nastroje-sk-1.1-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/sk/interaktivni-poradna-sk-4.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/sk/konfigurator-vlastneho-balicka-sk-1.0-gate4.2.js",
+    "dist/smart-tools/release/gate4.2/sk/kontrola-prekryvu-ucinnych-latek-sk-3.0-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/sk/mybears-product-guide-2.0-sk-core-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/sk/mybears-product-guide-2.0.3-sk-gate4.1.js",
+    "dist/smart-tools/release/gate4.2/sk/mybears-sk-loader-2.0.1-smart.js",
+    "dist/smart-tools/release/gate4.2/sk/porovnavac-produktov-sk-2.0-gate4.1.js"
+  ],
+  "checksums": [
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/homepage-nastroje-cz-1.0-gate4.1.js",
+      "sha256": "a02a6976a766f1c026224b808891d05e797393805eec66b16ead77e93c7d18cd"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/interaktivni-poradna-cz-4.0-gate4.1.js",
+      "sha256": "67eb1e8566bc32775a2cc62282d4582c78e81ad0068af168a8322d665e38e1b1"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/konfigurator-vlastniho-balicku-cz-1.0-gate4.1.js",
+      "sha256": "5646b8451a2ac54f0b3e4266e48cf6fd03561830533e4b6413d262652587a2ce"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/kontrola-prekryvu-ucinnych-latek-cz-2.0-gate4.1.js",
+      "sha256": "3e46e3201ca0284ee3ce7d820344df4a33b351a04ef63aae64eb208d60ac3171"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/mybears-cz-loader-2.0.1-smart.js",
+      "sha256": "a1bb51ceb1cfd050f42b2416fde3955c0a96fc3644bfce9457a0a687280c68c7"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/mybears-cz-loader-engine-2.0.1-smart.js",
+      "sha256": "078a4c4a678a1b32aa00e848a59b60d4ccdea5fe105b64700a2e586f2a9c53aa"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/mybears-product-guide-2.0-cz-core-gate4.1.js",
+      "sha256": "faa794f469d943f04a53e967c4c5009215b979b0cf8b998f92a32759e6dd5a8b"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/mybears-product-guide-2.0-cz-gate4.1.js",
+      "sha256": "31a38a5a3619bd0f399d8d7e9790e04faf4de109d764aeb601bee5ef326b2016"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/cz/porovnavac-produktu-cz-2.0-gate4.1.js",
+      "sha256": "d739fe5c6c20d0bdd656a46188d2d5e627bb84ee38aea8819cb3ca628f78ca3e"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/mybears-ui-2.0.0-gate4.1.css",
+      "sha256": "fc4eb28ed75d0e7a1f10265630c5520ebc656491afe0cd671f05c70ef99b2f73"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/homepage-nastroje-sk-1.1-gate4.1.js",
+      "sha256": "bac0f1fae4be90d3ea80a6d849dbe55f6141b60aaaeb3f3ba564ee549c8af48d"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/interaktivni-poradna-sk-4.0-gate4.1.js",
+      "sha256": "16335a6b04231313c0c0aea53a411ce3bae506ddf5d2686c1f24815848a69105"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/konfigurator-vlastneho-balicka-sk-1.0-gate4.2.js",
+      "sha256": "1a8b03e2804743aa7bff4d41f0ea49ce5eb447d7b535c6d969b8b9a21a5c4866"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/kontrola-prekryvu-ucinnych-latek-sk-3.0-gate4.1.js",
+      "sha256": "9049d18789b526bba2fea3eede09d650d26dfadfe79edcb08ae4a4881efeb13d"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/mybears-product-guide-2.0-sk-core-gate4.1.js",
+      "sha256": "1d4254ba3519442bdc13e05194d56c5246a51d420fed82fa9a2d7cb27c7f0eee"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/mybears-product-guide-2.0.3-sk-gate4.1.js",
+      "sha256": "da665c14c561fb9951f6a6f31fcf79d9955bfefa98c59a456102014cc7115aa3"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/mybears-sk-loader-2.0.1-smart.js",
+      "sha256": "e5064095460ecdf5638861d66f008a136bedf5464d599c4845b2fb88d82b776b"
+    },
+    {
+      "path": "dist/smart-tools/release/gate4.2/sk/porovnavac-produktov-sk-2.0-gate4.1.js",
+      "sha256": "56943d885962afcbf0b8f1c26d09e5d21598a2ae3233d16197c264025c0adf40"
+    }
+  ],
+  "rollbackFiles": [
+    {
+      "path": "dist/smart-tools/rollback/cz/homepage-layout-fix-1.0.js",
+      "sha256": "fd84bf93f10b42cf91e653770275e5c1059ca78c42c5691d9fe537e7a5b9cdbe"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/homepage-nastroje-cz-1.0.js",
+      "sha256": "2c122a84fc7daf8c386a1d6ed1528bfe25e78d03cddb8d101ee9488fe0417da1"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/interaktivni-poradna-cz-4.0.js",
+      "sha256": "1b99862915da2560d0031ee8dd596ceacc3ab7851cebefcc958b626efb37ce10"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/konfigurator-vlastniho-balicku-cz-1.0.js",
+      "sha256": "bb15fa36e81e682f1e69f9536098d065ac61993a077aa444b87bf84d6c61ede9"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/kontrola-prekryvu-ucinnych-latek-cz-2.0.js",
+      "sha256": "6e44e7ad645d854e12b4180435bdc55aed64ea82145125cde9391d1a90eab8e3"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/mybears-cz-loader-1.0.js",
+      "sha256": "b6fc27c68b77ad4ad5a6363982ffa4f4f19204f0164ed6f57b2befd0259d99b3"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/mybears-cz-loader-1.1.js",
+      "sha256": "a3949e57ee929270c2411dcdee14466ecbec86e84b207cf5562ae6e09f585013"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/mybears-product-guide-2.0-cz-core.js",
+      "sha256": "de57775866090ac99b7aef31ab3b50651822d40aa504f907f995c299cda441b5"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/mybears-product-guide-2.0-cz.js",
+      "sha256": "85fc96e3ab245329847d2280a9a31523b17cdd645664cb0efdafc49ad76cdac5"
+    },
+    {
+      "path": "dist/smart-tools/rollback/cz/porovnavac-produktu-cz-2.0.js",
+      "sha256": "7a053146b6929def3abb88ef8c85d4f33a01c3681d7be796d702c288f33c2e3e"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/homepage-layout-fix-1.0.js",
+      "sha256": "fd84bf93f10b42cf91e653770275e5c1059ca78c42c5691d9fe537e7a5b9cdbe"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/homepage-nastroje-sk-1.1.js",
+      "sha256": "79a89aa5b3d17d9751fd000c98d9cb1e5a4150edab23e750987bb546be481c2c"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/interaktivni-poradna-sk-4.0.js",
+      "sha256": "6768bb18aa2c4bcf478476cf3633e61736c7b93ae2a27b5a8a513e3490a81900"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/konfigurator-vlastneho-balicka-sk-1.0.js",
+      "sha256": "28e5cad82abfa0a10b4572da9aa6bb14c82b4e333efa6f954e7b7d694c23e2c1"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/kontrola-prekryvu-ucinnych-latek-sk-3.0.js",
+      "sha256": "ad26d61d3c011d968d988a11fc8827ff21ee4dee0b55fbc237d38955915f74d9"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/mybears-product-guide-2.0-sk-core.js",
+      "sha256": "6f732f19bfe7fbf142f5dce65ef6a6cdd3dc77d691735db3a6dec78c76c4c694"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/mybears-product-guide-2.0.3-sk.js",
+      "sha256": "49bd6fb0eaec857c43c1a821d794de515d08351bd110a5325a6d80ca92a3b686"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/mybears-sk-loader-1.0.js",
+      "sha256": "20224811d167c6f156ef1266f080a7640273957517b68ec5d76dc00327f59314"
+    },
+    {
+      "path": "dist/smart-tools/rollback/sk/porovnavac-produktov-sk-2.0.js",
+      "sha256": "498e77c1f719c0d1e9c6663f8436d9bff60bbf065fd9ac968ccee2b990a14f8c"
+    }
+  ],
+  "cz": {
+    "loader": "mybears-cz-loader-2.0.1-smart.js",
+    "engine": "mybears-cz-loader-engine-2.0.1-smart.js",
+    "rollbackWrapper": "mybears-cz-loader-1.1.js",
+    "rollbackLoader": "mybears-cz-loader-1.0.js",
+    "tools": [
+      {
+        "key": "compare",
+        "pathname": "/interaktivni-porovnani-produktu",
+        "candidate": "porovnavac-produktu-cz-2.0-gate4.1.js",
+        "original": "porovnavac-produktu-cz-2.0.js"
+      },
+      {
+        "key": "guide",
+        "pathname": "/",
+        "candidate": "mybears-product-guide-2.0-cz-gate4.1.js",
+        "original": "mybears-product-guide-2.0-cz.js"
+      },
+      {
+        "key": "bundle",
+        "pathname": "/konfigurator-vlastniho-balicku",
+        "candidate": "konfigurator-vlastniho-balicku-cz-1.0-gate4.1.js",
+        "original": "konfigurator-vlastniho-balicku-cz-1.0.js"
+      },
+      {
+        "key": "overlap",
+        "pathname": "/kontrola-prekryvu-ucinnych-latek",
+        "candidate": "kontrola-prekryvu-ucinnych-latek-cz-2.0-gate4.1.js",
+        "original": "kontrola-prekryvu-ucinnych-latek-cz-2.0.js"
+      },
+      {
+        "key": "advice",
+        "pathname": "/interaktivni-poradna",
+        "candidate": "interaktivni-poradna-cz-4.0-gate4.1.js",
+        "original": "interaktivni-poradna-cz-4.0.js"
+      },
+      {
+        "key": "hub",
+        "pathname": "/",
+        "candidate": "homepage-nastroje-cz-1.0-gate4.1.js",
+        "original": "homepage-nastroje-cz-1.0.js"
+      }
+    ],
+    "guideCore": {
+      "candidate": "mybears-product-guide-2.0-cz-core-gate4.1.js",
+      "original": "mybears-product-guide-2.0-cz-core.js"
+    }
+  },
+  "sk": {
+    "loader": "mybears-sk-loader-2.0.1-smart.js",
+    "rollbackLoader": "mybears-sk-loader-1.0.js",
+    "tools": [
+      {
+        "key": "compare",
+        "pathname": "/interaktivne-porovnanie-produktov",
+        "candidate": "porovnavac-produktov-sk-2.0-gate4.1.js",
+        "original": "porovnavac-produktov-sk-2.0.js"
+      },
+      {
+        "key": "guide",
+        "pathname": "/",
+        "candidate": "mybears-product-guide-2.0.3-sk-gate4.1.js",
+        "original": "mybears-product-guide-2.0.3-sk.js"
+      },
+      {
+        "key": "bundle",
+        "pathname": "/konfigurator-vlastneho-balicka",
+        "candidate": "konfigurator-vlastneho-balicka-sk-1.0-gate4.2.js",
+        "original": "konfigurator-vlastneho-balicka-sk-1.0.js"
+      },
+      {
+        "key": "overlap",
+        "pathname": "/kontrola-prekrytia-ucinnych-latok",
+        "candidate": "kontrola-prekryvu-ucinnych-latek-sk-3.0-gate4.1.js",
+        "original": "kontrola-prekryvu-ucinnych-latek-sk-3.0.js"
+      },
+      {
+        "key": "advice",
+        "pathname": "/interaktivna-poradna",
+        "candidate": "interaktivni-poradna-sk-4.0-gate4.1.js",
+        "original": "interaktivni-poradna-sk-4.0.js"
+      },
+      {
+        "key": "hub",
+        "pathname": "/",
+        "candidate": "homepage-nastroje-sk-1.1-gate4.1.js",
+        "original": "homepage-nastroje-sk-1.1.js"
+      }
+    ],
+    "guideCore": {
+      "candidate": "mybears-product-guide-2.0-sk-core-gate4.1.js",
+      "original": "mybears-product-guide-2.0-sk-core.js"
+    }
+  }
+}
